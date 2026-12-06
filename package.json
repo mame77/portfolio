@@ -1,1 +1,1 @@
-{"scripts":{"build":"mkdir -p dist && cp index.html style.css dist/"},"private":true}
+{"scripts":{"build":"mkdir -p dist && cp index.html style.css dist/ && cp -r mir dist/"},"private":true}
